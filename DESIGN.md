@@ -109,3 +109,4 @@ Open questions:
 - **Voicing display:** chord diagrams by default, with a toggle to text tab.
 - **Build:** Vite, plain JavaScript modules, no framework.
 - **Chords are stored by scale degree, not name,** so changing key moves the whole song.
+- **Hosting:** a Cloudflare Worker serving static assets (Workers Builds) instead of Pages. Same result for a static site, and it's Cloudflare's default path for new projects.

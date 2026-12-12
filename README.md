@@ -15,10 +15,11 @@ npm run build    # static site in dist/
 
 ## Deploy
 
-Cloudflare Pages, connected to this GitHub repo:
+Cloudflare Workers (static assets), connected to this GitHub repo with Workers Builds.
+`wrangler.jsonc` serves `dist/` and runs `npm run build` before each deploy.
 
-- Build command: `npm run build`
-- Build output directory: `dist`
+- Build command: empty or `npm run build`
+- Deploy command: `npx wrangler deploy`
 - Node version: pinned in `.nvmrc` and `.node-version` (Vite 8 needs 22.12+)
 
-Every push builds automatically; non-production branches get preview URLs.
+Every push to the production branch deploys; other branches can get preview URLs if enabled.

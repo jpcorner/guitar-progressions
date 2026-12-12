@@ -13,4 +13,5 @@ Phone-first single-page web app (Vite + plain JS modules + Tone.js). No backend.
 - Store chords by scale degree (`{ deg }`), never by name; resolve names from the key at render time.
 - Spell notes by letter (F# major's vii° is E#°, not F°).
 - Phone first: portrait, tap targets 44px or larger, the chord palette stays in the bottom thumb zone, dark theme.
+- Deploys via Cloudflare Workers Builds using `wrangler.jsonc`; keep its `name` matching the Worker (`guitar-progressions`).
 - Before pushing: `npm test` and `npm run build`; for UI changes, check a phone-size screenshot (375×667 and 390×664).

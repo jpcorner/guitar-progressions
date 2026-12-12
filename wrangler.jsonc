@@ -1,0 +1,13 @@
+// Cloudflare Workers config: serve the built static site from dist/.
+// `wrangler deploy` runs the Vite build first, so the Cloudflare build command
+// can be left empty (or set to `npm run build`; building twice is harmless).
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "guitar-progressions",
+  "compatibility_date": "2025-06-01",
+  "build": { "command": "npm run build" },
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
+  }
+}
