@@ -1,0 +1,24 @@
+# Progression sketchpad
+
+A phone-first sketchpad for turning a chord loop into a song. See [DESIGN.md](DESIGN.md) for the plan.
+
+**v0:** pick a key, tap chords from the key's palette into a looping section, set the tempo, and see every chord as open, barre and triad shapes (diagram or tab).
+
+## Develop
+
+```sh
+npm install
+npm run dev      # http://localhost:5173 (also on your LAN, for testing on a phone)
+npm test         # theory and voicing tests across all 24 keys
+npm run build    # static site in dist/
+```
+
+## Deploy
+
+Cloudflare Pages, connected to this GitHub repo:
+
+- Build command: `npm run build`
+- Build output directory: `dist`
+- Node version: from `.nvmrc`
+
+Every push builds automatically; non-production branches get preview URLs.
