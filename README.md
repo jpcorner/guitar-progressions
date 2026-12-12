@@ -19,6 +19,6 @@ Cloudflare Pages, connected to this GitHub repo:
 
 - Build command: `npm run build`
 - Build output directory: `dist`
-- Node version: from `.nvmrc`
+- Node version: pinned in `.nvmrc` and `.node-version` (Vite 8 needs 22.12+)
 
 Every push builds automatically; non-production branches get preview URLs.
