@@ -9,5 +9,8 @@
   "assets": {
     "directory": "./dist",
     "not_found_handling": "single-page-application"
-  }
+  },
+  // Lets non-production branches (e.g. Claude's work branches) build
+  // preview URLs with `npx wrangler preview`.
+  "previews": {}
 }
